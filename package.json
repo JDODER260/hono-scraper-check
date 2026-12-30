@@ -1,0 +1,66 @@
+{
+  "name": "hono-scraper-check",
+  "version": "0.1.0",
+  "description": "An \"Are you human?\" page for the visitors of your Hono site who look like scrapers and AI crawlers, and only for them.",
+  "keywords": [
+    "hono",
+    "middleware",
+    "deno",
+    "bun",
+    "scraper",
+    "bot",
+    "bot-detection",
+    "ai-crawler",
+    "gptbot",
+    "turnstile",
+    "hcaptcha",
+    "recaptcha",
+    "captcha",
+    "rate-limit"
+  ],
+  "license": "MIT",
+  "author": "JDODER260",
+  "homepage": "https://github.com/JDODER260/hono-scraper-check#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JDODER260/hono-scraper-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JDODER260/hono-scraper-check/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "commonjs",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.d.ts",
+    "CHANGELOG.md",
+    "DISCLAIMER.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "scraper-check": "^0.1.1"
+  },
+  "peerDependencies": {
+    "hono": ">=4"
+  },
+  "devDependencies": {
+    "@hono/node-server": "^2.2.0",
+    "@types/node": "^20.19.43",
+    "hono": "^5.0.0",
+    "hono4": "npm:hono@^4.10.0",
+    "typescript": "^6.0.3"
+  }
+}
